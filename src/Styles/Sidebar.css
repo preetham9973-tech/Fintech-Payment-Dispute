@@ -1,0 +1,349 @@
+/* ==============================
+   SIDEBAR MAIN CONTAINER
+================================ */
+.sidebar {
+  position: fixed;
+
+  top: 70px;
+  left: 0;
+  bottom: 0;
+
+  width: 260px;
+  height: calc(100vh - 70px);
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 20px 14px;
+  box-sizing: border-box;
+
+  background: #ffffff;
+  border-right: 1px solid #e8edf3;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  z-index: 900;
+}
+
+/* Scrollbar */
+
+.sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #dce2eb;
+  border-radius: 10px;
+}
+
+/* ==============================
+   NAVIGATION MENU
+================================ */
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Section Heading */
+
+.sidebar-heading {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  color: #98a2b3;
+
+  margin: 22px 10px 10px;
+  text-transform: uppercase;
+}
+
+.sidebar-heading:first-child {
+  margin-top: 5px;
+}
+
+/* ==============================
+   SIDEBAR LINKS
+================================ */
+
+.sidebar-link {
+  width: 100%;
+  min-height: 42px;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 0 12px;
+  box-sizing: border-box;
+
+  text-decoration: none;
+
+  color: #647084;
+  font-size: 13px;
+  font-weight: 500;
+
+  border-radius: 7px;
+
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+/* Icons */
+
+.sidebar-link svg {
+  width: 16px;
+  min-width: 16px;
+  height: 16px;
+  font-size: 15px;
+}
+
+/* Hover */
+
+.sidebar-link:hover {
+  background: #f2f5ff;
+  color: #4169e1;
+}
+
+/* Active Link */
+
+.sidebar-link.active {
+  background: #eaf0ff;
+  color: #4169e1;
+  font-weight: 600;
+
+  border-left: 3px solid #4169e1;
+  padding-left: 9px;
+}
+
+/* ==============================
+   PARENT MENU
+================================ */
+
+.menu-parent {
+  user-select: none;
+}
+
+.menu-parent span:nth-child(2) {
+  flex: 1;
+}
+
+/* Dropdown Arrow */
+
+.menu-arrow {
+  margin-left: auto;
+  font-size: 11px !important;
+  color: #98a2b3;
+}
+
+/* ==============================
+   SUBMENU
+================================ */
+
+.submenu {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+  margin-left: 17px;
+  padding-left: 12px;
+
+  border-left: 1px solid #e5eaf2;
+}
+
+/* Submenu Links */
+
+.submenu .sidebar-link {
+  min-height: 38px;
+  padding: 0 10px;
+
+  font-size: 12px;
+}
+
+/* Submenu Active */
+
+.submenu .sidebar-link.active {
+  background: #f0f4ff;
+  border-left: none;
+  padding-left: 10px;
+  color: #4169e1;
+}
+
+/* ==============================
+   NOTIFICATION BADGE
+================================ */
+
+.sidebar-badge {
+  margin-left: auto;
+
+  min-width: 20px;
+  height: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 5px;
+  box-sizing: border-box;
+
+  background: #fff0e8;
+  color: #ed7d31;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  border-radius: 20px;
+}
+
+/* ==============================
+   BOTTOM SECTION
+================================ */
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+/* ==============================
+   SUPPORT CARD
+================================ */
+
+.sidebar-support {
+  margin: 22px 3px 15px;
+
+  padding: 17px 13px;
+
+  background: linear-gradient(
+    135deg,
+    #f0f4ff,
+    #e8efff
+  );
+
+  border: 1px solid #e0e9ff;
+  border-radius: 11px;
+
+  text-align: center;
+}
+
+/* Support Icon */
+
+.support-icon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 12px;
+
+  background: #4169e1;
+  color: #ffffff;
+
+  border-radius: 10px;
+  font-size: 17px;
+}
+
+/* Support Heading */
+
+.sidebar-support h4 {
+  margin: 0 0 8px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  color: #24324b;
+}
+
+/* Support Description */
+
+.sidebar-support p {
+  margin: 0 0 14px;
+
+  color: #7b879b;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* Support Button */
+
+.support-button {
+  display: block;
+
+  padding: 9px 10px;
+
+  background: #4169e1;
+  color: #ffffff;
+
+  border-radius: 6px;
+
+  text-decoration: none;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.support-button:hover {
+  background: #3154c5;
+}
+
+/* ==============================
+   LOGIN LINK
+================================ */
+
+.login-link {
+  margin-top: 10px;
+  border-top: 1px solid #edf0f5;
+  border-radius: 0;
+
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.login-link:hover {
+  background: #fff1f1;
+  color: #e34d4d;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media screen and (max-width: 1024px) {
+
+  .sidebar {
+    width: 230px;
+  }
+
+}
+
+@media screen and (max-width: 768px) {
+
+  .sidebar {
+    width: 230px;
+    height: calc(100vh - 65px);
+    top: 65px;
+  }
+
+}
+
+@media screen and (max-width: 480px) {
+
+  .sidebar {
+    width: 210px;
+    padding: 15px 10px;
+  }
+
+  .sidebar-link {
+    font-size: 12px;
+  }
+
+  .sidebar-support {
+    padding: 13px 10px;
+  }
+
+}
