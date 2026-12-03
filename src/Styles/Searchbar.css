@@ -1,0 +1,79 @@
+/* Search Bar Container */
+
+.searchbar-container {
+  width: 100%;
+  max-width: 400px;
+  position: relative;
+}
+
+/* Input Wrapper */
+
+.searchbar-input-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 45px;
+  padding: 0 14px;
+  background: #ffffff;
+  border: 1px solid #e5e7ef;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Focus Effect */
+
+.searchbar-input-wrapper:focus-within {
+  border-color: #625bff;
+  box-shadow: 0 0 0 3px rgba(98, 91, 255, 0.1);
+}
+
+/* Search Icon */
+
+.searchbar-icon {
+  color: #9298a8;
+  font-size: 15px;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+/* Input Field */
+
+.searchbar-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #252a3a;
+  font-size: 13px;
+}
+
+.searchbar-input::placeholder {
+  color: #a5a9b5;
+}
+
+/* Clear Button */
+
+.searchbar-clear {
+  border: none;
+  background: transparent;
+  color: #9298a8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  padding: 5px;
+}
+
+.searchbar-clear:hover {
+  color: #625bff;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .searchbar-container {
+    max-width: 100%;
+  }
+}
